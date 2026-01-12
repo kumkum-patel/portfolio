@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Creative Portfolio — Kumkum Patel</title>
+   <link rel="stylesheet" href="portfolio.css">
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">KP</div>
+        <div class="name">
+          <h1>Kumkum Patel</h1>
+          <p>  FullStack Developer • Designer • Creator</p>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-card">
+          <h2>Hi, I'm <span style="color:var(--accent)">Kumkum</span> —
+            building beautiful &amp; usable web experiences.</h2>
+          <p class="lead">I design clean interfaces and write thoughtful code that helps brands communicate clearly. I love color, motion, and delightful micro-interactions.</p>
+
+          <div class="hero-stats">
+            <div class="stat">
+              <h3>5+</h3>
+              <p>Years Experience</p>
+            </div>
+            <div class="stat">
+              <h3>30+</h3>
+              <p>Projects</p>
+            </div>
+            <div class="stat">
+              <h3>Available</h3>
+              <p>for work</p>
+            </div>
+          </div>
+
+          <div style="margin-top:18px;display:flex;gap:12px;align-items:center">
+            <a class="btn" href="#projects" style="text-decoration:none;padding:10px 14px;background:linear-gradient(90deg,var(--accent),#8e7dff);color:white;border-radius:12px;font-weight:700">See Projects</a>
+            <a href="#contact" style="text-decoration:none;padding:10px 14px;border-radius:12px;background:transparent;border:2px solid rgba(0,0,0,0.06);font-weight:700;color:var(--accent)">Hire Me</a>
+          </div>
+
+          <div class="signature">— kumkump</div>
+        </div>
+
+        <aside style="display:flex;flex-direction:column;gap:12px">
+          <div class="hero-card">
+            <h4>Featured Project</h4>
+            <div class="project-thumb">Brand Site</div>
+            <p class="project-desc">A colorful, responsive brand website with animated hero and CMS integration.</p>
+          </div>
+
+          <div class="hero-card">
+            <h4>Contact</h4>
+            <div class="contact">
+              <a class="btn" href="mailto:kumkump793@gmail.com">kumkump793@gmail.com</a>
+              <a class="btn" href="https://github.com/kumkum-patel" target="_blank" rel="noopener">GitHub</a>
+              
+              
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section id="about" class="section">
+        <h3>About Me</h3>
+        <div class="hero-card" style="display:flex;gap:18px;align-items:center">
+          <div style="width:110px;height:110px;border-radius:14px;background:linear-gradient(135deg,#a18cd1,#fbc2eb);display:flex;align-items:center;justify-content:center;font-size:20px;color:white">Photo</div>
+          <div>
+            <p style="margin:0;color:var(--muted)">I'm a product-focused designer & developer who enjoys turning ideas into engaging digital products. My toolbox includes HTML, CSS, JavaScript, React, and an eye for refined visuals.</p>
+            <div style="margin-top:10px" class="skills">
+              <div class="skill">HTML5</div>
+              <div class="skill">CSS3</div>
+              <div class="skill">JavaScript</div>
+              <div class="skill">React</div>
+              <div class="skill">Figma</div>
+              <div class="skill">Python</div>
+              <div class="skill">Django</div>
+              <div class="skill">Flask</div>
+              <div class="skill">Git</div>
+              <div class="skill">MySQL</div>
+              <div class="skill">MongoDB</div>
+              <div class="skill">REST APIs</div>
+              <dīv class="skill">C</div>
+              <div class="skill">Java</div>
+              <div class="skill">Python</div>
+              <div class="skill">Jupyter Notebook</div>
+              <div class="skill">VS Code</div>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <h3>Selected Projects</h3>
+        <div class="projects">
+          <div class="card">
+            <div class="project-thumb">E‑Commerce UI</div>
+            <div class="project-title">Shoply — UI Revamp</div>
+            <p class="project-desc">A modern, mobile-first e‑commerce interface with quick-add microinteractions.</p>
+            <div class="tags"><span class="tag">React</span><span class="tag">UI</span><span class="tag">Animation</span></div>
+          </div>
+
+          <div class="card">
+            <div class="project-thumb">Dashboard</div>
+            <div class="project-title">Pulse — Analytics Dashboard</div>
+            <p class="project-desc">Data visualizations and charts for product growth metrics.</p>
+            <div class="tags"><span class="tag">Charts</span><span class="tag">UX</span></div>
+          </div>
+
+          <div class="card">
+            <div class="project-thumb">Portfolio</div>
+            <div class="project-title">Portfolio — Personal Site</div>
+            <p class="project-desc">This very portfolio you’re looking at: colorful, fast, and responsive.</p>
+            <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <h3>Get in Touch</h3>
+        <div class="hero-card" style="display:flex;flex-direction:column;gap:12px">
+          <p style="margin:0;color:var(--muted)">Interested in working together? I’m open to freelance & full‑time opportunities. Send a quick message and I’ll reply within a day.</p>
+          <form onsubmit="alert('This is a demo form — wire up your backend!');return false;" style="display:flex;gap:8px;flex-wrap:wrap">
+            <input type="text" placeholder="Your name" required style="padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.06);flex:1;min-width:200px">
+            <input type="email" placeholder="Email" required style="padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.06);flex:1;min-width:200px">
+            <textarea placeholder="Message" required style="padding:10px;border-radius:10px;border:1px solid rgba(0,0,0,0.06);min-width:100%;height:110px"></textarea>
+            <button type="submit" class="btn">Send Message</button>
+          </form>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      Built with ❤️ • kk • © <span id="year"></span>
+    </footer>
+  </div>
+
+  <script>
+    // small script to set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
